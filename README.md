@@ -6,7 +6,7 @@
 
 | Week Of | Mon | Tue | Wed | Thu | Fri | Sat | Sun (Off) | Weekly Summary / Notes |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **June 29** | 🟢 | 🟢 | ⚪ | ⚪ | ⚪ | ⚪ | 😴 | *Started the tracker!* |
+| **June 29** | 🟢 | 🟢 | 🟢 | ⚪ | ⚪ | ⚪ | 😴 | *Started the tracker!* |
 | **Next Week**| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | 😴 | |
 
 ---
